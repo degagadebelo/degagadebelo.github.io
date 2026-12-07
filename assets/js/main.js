@@ -12,7 +12,7 @@
      It then appears in the footer, on the contact card and in the form.
      While this is empty, those email options stay hidden.
      ================================================================= */
-  const CONTACT_EMAIL = '';
+  const CONTACT_EMAIL = 'degagadebelo@gmail.com';
 
   const $ = (selector, scope = document) => scope.querySelector(selector);
   const $$ = (selector, scope = document) => [...scope.querySelectorAll(selector)];
