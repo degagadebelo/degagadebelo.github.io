@@ -5,21 +5,10 @@ Static HTML5, CSS3 and vanilla JavaScript (ES6). No frameworks, no libraries, no
 
 Live address after deployment: `https://degagadebelo.github.io/`
 
-## First step: add your email address
+## Contact settings
 
-Your email address is deliberately **not** written into the pages. To switch it on:
-
-1. Open `assets/js/main.js`.
-2. Find this line near the top and type your address between the quotes:
-
-   ```js
-   const CONTACT_EMAIL = '';
-   ```
-
-3. Save and upload.
-
-Your email then appears in the footer and on the contact card, and the form gains a **Send by email** button.
-Until then those options stay hidden and the form sends through WhatsApp.
+- **Email.** Your address is set in `assets/js/main.js` on line 15 (`const CONTACT_EMAIL`). Change it there if it ever changes; it then updates the footer, the contact card and the form together.
+- **Telegram.** The username `@abusha_10` is written into the HTML pages and the contact file. To change it, use "Replace in files" for `abusha_10`.
 
 ## Features
 
@@ -90,8 +79,8 @@ python3 -m http.server 8000
 | AMG logo | `assets/images/amg-logo.webp` |
 | Social share image (1200 x 630) | `assets/images/og-image.jpg` |
 
-The research and project PDFs supplied here are **one page summaries**. When you upload a full paper,
-also change the sentence "Each download is a one page summary" near the top of the library in `research.html`.
+The three research PDFs are the full documents (a thesis, a term paper and a group research proposal).
+The two project briefs in `assets/documents/projects/` are short summaries; replace them if you have fuller material.
 
 **Portrait.** The home page uses `portrait-480.webp`, `portrait-720.webp` and `portrait-1080.webp`
 (transparent background, width to height ratio 1212 : 1297). The About page and search data use
@@ -142,10 +131,9 @@ On light backgrounds, gold text uses the darker `--accent-text` so it stays read
 ### Contact details
 
 Phone, LinkedIn, Telegram and WhatsApp links are written in the HTML; use "Replace in files" to change them.
-If your phone number changes, also edit `assets/documents/Degaga-Debelo.vcf` and create a new QR code for
+If your phone number or email changes, also edit `assets/documents/Degaga-Debelo.vcf` and create a new QR code for
 `assets/images/qr-contact.svg` with any QR generator, using the text of the `.vcf` file.
-The QR code and contact file contain no email address; add an `EMAIL:` line if you want one and
-regenerate the QR code.
+The QR code and contact file include your email and Telegram link; regenerate the QR code if you edit the contact file.
 
 ### Receive form messages directly (optional)
 
