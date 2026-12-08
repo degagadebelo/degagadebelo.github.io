@@ -3,7 +3,7 @@
 Personal brand website for **Degaga Debelo**, Junior Investment & Advisory Analyst.
 Static HTML5, CSS3 and vanilla JavaScript (ES6). No frameworks, no libraries, no build step, no server.
 
-Live address after deployment: `https://degagadebelo.github.io/`
+Live address after deployment: `https://degagadebelo.vercel.app/`
 
 ## Contact settings
 
@@ -178,7 +178,7 @@ git push -u origin main
 - Check the share preview with LinkedIn's Post Inspector.
 - Run Lighthouse in Chrome DevTools.
 - When pages change, update the `lastmod` dates in `sitemap.xml`.
-- If you move to a custom domain or another username, replace `https://degagadebelo.github.io/` in all
+- If you move to a custom domain or another username, replace `https://degagadebelo.vercel.app/` in all
   HTML files, `sitemap.xml`, `robots.txt` and the contact file.
 
 ## Privacy
